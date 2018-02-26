@@ -1,1 +1,12 @@
 Paper on plant community change: http://onlinelibrary.wiley.com/doi/10.1002/eap.1544/full
+
+Papers on Portal ants:
+Davidson et al 1980 http://www.jstor.org/stable/pdf/1307877.pdf?casa_token=yypyScNy6mcAAAAA:LTHlKmiDHKVjloyxmQyYMP6KDU2w5ubfxwHd4SBugIZ_1-C04AKmbbsCYtDO7xx_EdsNtbcC_nAEtu7FKUl_HuQFWAQowXAF22JGf_8N-I7frVhLXKc
+
+Davidson 1985 http://www.jstor.org/stable/2461269?seq=1#page_scan_tab_contents
+
+Davidson, Inouye, Brown 1984 http://www.jstor.org/stable/1937774?casa_token=yEjoQG_hECsAAAAA:dLCdL9qQ0yZMYuhuU3C8YYsqkG55i0GSLnr3OgG5dafhlJ7XCxTeeQXwHj5s73ka5eAI0tf-w-ENnsWSUX1mGDtwP4A70vffnD5tMPaRGiUZfddfL2c&seq=1#page_scan_tab_contents
+
+Davidson, Samson, Inouye 1985 http://www.jstor.org/stable/1940397?casa_token=2WbQL09Vk-8AAAAA:cmPPWKV_3MgtPCxP63th0xY5pSEDtK8FsjUShE9XPkjo4L7bVHkJyWedfAEEd_96n2RpAN819sbNRgs6t3Y8QOfuyuAONSTyEaeIeJ1dKP_EY2ts4xs&seq=1#page_scan_tab_contents
+
+
