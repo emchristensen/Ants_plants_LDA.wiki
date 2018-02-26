@@ -9,4 +9,5 @@ Davidson, Inouye, Brown 1984 http://www.jstor.org/stable/1937774?casa_token=yEjo
 
 Davidson, Samson, Inouye 1985 http://www.jstor.org/stable/1940397?casa_token=2WbQL09Vk-8AAAAA:cmPPWKV_3MgtPCxP63th0xY5pSEDtK8FsjUShE9XPkjo4L7bVHkJyWedfAEEd_96n2RpAN819sbNRgs6t3Y8QOfuyuAONSTyEaeIeJ1dKP_EY2ts4xs&seq=1#page_scan_tab_contents
 
-
+Davidson 1977 http://www.jstor.org/stable/pdf/1936208.pdf?casa_token=Pgl6_aCvObQAAAAA:d5DSJWIYZCubbfY5Q9Kg3J2oAggt1ISN5qyCU2cRaTAn8873bSAQTZyXMYl7-eLc_oVu9yzAsnjS7eIRskZ8PdGJTxVsYReIeIsRRTbemrptozMLWR8
+* Potentially has info on species traits, e.g. foraging territory size
