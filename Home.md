@@ -1,6 +1,6 @@
 Paper on plant community change: http://onlinelibrary.wiley.com/doi/10.1002/eap.1544/full
 
-Papers on Portal ants:
+## Papers on Portal ants:
 
 Competition and the structure of granivore communities [Davidson et al 1980](http://www.jstor.org/stable/pdf/1307877.pdf?casa_token=yypyScNy6mcAAAAA:LTHlKmiDHKVjloyxmQyYMP6KDU2w5ubfxwHd4SBugIZ_1-C04AKmbbsCYtDO7xx_EdsNtbcC_nAEtu7FKUl_HuQFWAQowXAF22JGf_8N-I7frVhLXKc)
 * categorized ant species as individual vs column foragers (a way to divide up resources)
