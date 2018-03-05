@@ -19,3 +19,13 @@ Papers on Portal ants:
 
 [Davidson 1977](http://www.jstor.org/stable/pdf/1936208.pdf?casa_token=Pgl6_aCvObQAAAAA:d5DSJWIYZCubbfY5Q9Kg3J2oAggt1ISN5qyCU2cRaTAn8873bSAQTZyXMYl7-eLc_oVu9yzAsnjS7eIRskZ8PdGJTxVsYReIeIsRRTbemrptozMLWR8)
 * Potentially has info on species traits, e.g. foraging territory size
+
+[Davidson 1977b](http://www.jstor.org/stable/pdf/1936209.pdf)
+* Foraging type: group foragers take advantage of high density seed caches, individual foragers cover more ground
+* experiments near Rodeo
+* found some body length measurements (novo cock=9.8mm, pogo barb=9.2mm, phei dese=3.4mm)
+* pogo rugo is mainly a group forager, but does switch to individual when resources are low/scattered, changes seasonally
+* individual foragers: novo cock, pogo mari, pogo dese, phei dese, pogo pima
+* group foragers: phei xero, pogo rugo
+* foraging style is not always straightforward (can be different in different locations for same species)
+* pogo rugo and pogo barb store seeds
